@@ -1,0 +1,11 @@
+sx-php-mail, Packagist, read 2026-12-20. Packages found by the six search terms: 1827. No package is named here.
+
+top 20 by downloads (20): abandoned flag 3 (15.0%); no release in the last 12 months 7 (35.0%); last release over 2 years ago 5 (25.0%); with a known security advisory 4 (20.0%); mentions SMTP 0 (0.0%), DKIM 0 (0.0%), queueing 0 (0.0%), an email API 6 (30.0%).
+top 100 by downloads (100): abandoned flag 8 (8.0%); no release in the last 12 months 28 (28.0%); last release over 2 years ago 20 (20.0%); with a known security advisory 18 (18.0%); mentions SMTP 6 (6.0%), DKIM 1 (1.0%), queueing 0 (0.0%), an email API 31 (31.0%).
+top 1,000 by downloads (1000): abandoned flag 97 (9.7%); no release in the last 12 months 500 (50.0%); last release over 2 years ago 403 (40.3%); with a known security advisory 39 (3.9%); mentions SMTP 65 (6.5%), DKIM 2 (0.2%), queueing 17 (1.7%), an email API 273 (27.3%).
+all by downloads (1827): abandoned flag 126 (6.9%); no release in the last 12 months 889 (48.7%); last release over 2 years ago 653 (35.7%); with a known security advisory 41 (2.2%); mentions SMTP 243 (13.3%), DKIM 3 (0.2%), queueing 55 (3.0%), an email API 486 (26.6%).
+
+Lowest PHP version the latest release asks for (top 1,000): not stated 201, 8.1 134, 8.2 124, 8.3 76, 8.4 60, 7.4 57, 8.0 57, 5.3 54, 7.2 34, 5.4 32
+Licences (all): MIT 1164, none 166, BSD-3-Clause 102, GPL-2.0-or-later 74, proprietary 55, Apache-2.0 34, OSL-3.0 34, LGPL-3.0-or-later 26
+Downloads: the top 20 packages hold 83.7% of all downloads.
+Limits: features read from descriptions and keywords only (lower bound); GitHub archived status not read; hand-check 30 rows of packages.tsv before publishing.
